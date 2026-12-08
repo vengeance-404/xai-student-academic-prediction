@@ -1,0 +1,7 @@
+Feature,Mean Absolute SHAP
+study_hours,1.7004536
+assignments_completed,1.1686862
+previous_score,0.91015714
+attendance,0.72825646
+internet_usage,0.4311668
+sleep_hours,0.3986128
