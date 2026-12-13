@@ -227,3 +227,6 @@ logs/
 .env
 .env.*
 !.env.example
+
+# Runtime-generated per-prediction SHAP waterfall plots
+artifacts/shap_waterfall_*.png
